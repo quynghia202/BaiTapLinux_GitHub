@@ -1,8 +1,8 @@
 # BÀI TẬP THỰC HÀNH LINUX
 
 ## 1. Thông tin sinh viên
-- Họ tên: Nguyễn Đức Toàn
-- Mã sinh viên: 2400163
+- Họ tên: Vương Quý Nghĩa
+- Mã sinh viên: 2400159
 - Lớp: K48 CNTT1
 - Học phần: Linux và lập trình mã nguồn mở
 
